@@ -83,6 +83,13 @@ def build_prompt(t, scores):
         rnd = random.Random(t["id"])
         phone = f"At the very end, add a line: 'Contact: 03{rnd.randint(0,4)}{rnd.randint(0,9)}-{rnd.randint(1000000,9999999)}'."
 
+    a, b = t["students_mentioned"]
+    if scores["scaffolds_assessment"] == 1:
+        # Scaffolds must stay missing, so mention the students somewhere neutral instead.
+        students_rule = f"In the Project Story or weekly outline, mention that {a} and {b} came up with the project idea."
+    else:
+        students_rule = f"In the Scaffolds section, mention students {a} and {b} by first name."
+
     return f"""You are {t['name']}, a {t['subject']} teacher for Grade {t['grade']} at the {t['campus']} campus
 of a school network in Pakistan, with {t['years_experience']} years of teaching experience.
 {STYLE[t['pbl_confidence']]}
@@ -98,7 +105,7 @@ Rules:
 - Level 1 means that part is missing: leave the section empty, write "TBD", or skip the idea entirely.
 - Never mention levels, scores, or rubrics. It must read like a real teacher's plan.
 - Use a realistic local context suited to Pakistan (community, city, school life) and the subject.
-- In the Scaffolds section, mention students {t['students_mentioned'][0]} and {t['students_mentioned'][1]} by first name.
+- {students_rule}
 - Fill in the header line with your details; choose a sensible duration and launch date in early 2027.
 - End with your name as a sign-off. {phone}
 - Output only the plan in Markdown."""
@@ -109,6 +116,7 @@ def main():
     parser.add_argument("--limit", type=int, default=None, help="only generate this many plans")
     parser.add_argument("--dry-run", action="store_true", help="print the first prompt and stop")
     parser.add_argument("--ids", nargs="+", default=None, help="only these teacher IDs, e.g. --ids T18 T25")
+    parser.add_argument("--force", action="store_true", help="rewrite plans even if they already exist")
     args = parser.parse_args()
 
     teachers = json.loads((DATA / "teachers.json").read_text(encoding="utf-8"))
@@ -120,7 +128,7 @@ def main():
         return
 
     llm = ChatOpenAI(model=MODEL, temperature=0.9)
-    todo = [t for t in teachers if not (PLANS / f"{t['id']}_v1.md").exists()]
+    todo = [t for t in teachers if args.force or not (PLANS / f"{t['id']}_v1.md").exists()]
     if args.ids:
         wanted = {i.upper() for i in args.ids}
         todo = [t for t in todo if t["id"] in wanted]
