@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "T01",
+    "name": "Farah Khan",
+    "email": "farah.khan@example.edu.pk",
+    "campus": "Deodar",
+    "subject": "Science",
+    "grade": 9,
+    "years_experience": 9,
+    "pbl_confidence": "confident",
+    "students_mentioned": [
+      "Mahnoor",
+      "Minahil"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "on_time",
+      "preferred_intervention": "worked_example",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T02",
+    "name": "Fariha Khan",
+    "email": "fariha.khan@example.edu.pk",
+    "campus": "Deodar",
+    "subject": "Science",
+    "grade": 8,
+    "years_experience": 6,
+    "pbl_confidence": "confident",
+    "students_mentioned": [
+      "Saad",
+      "Hassan"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "on_time",
+      "preferred_intervention": "worked_example",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T03",
+    "name": "Kamran Sheikh",
+    "email": "kamran.sheikh@example.edu.pk",
+    "campus": "Deodar",
+    "subject": "Computer Science",
+    "grade": 4,
+    "years_experience": 11,
+    "pbl_confidence": "confident",
+    "students_mentioned": [
+      "Hassan",
+      "Inaya"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "on_time",
+      "preferred_intervention": "targeted_feedback",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T04",
+    "name": "Uzma Chaudhry",
+    "email": "uzma.chaudhry@example.edu.pk",
+    "campus": "Deodar",
+    "subject": "Social Studies",
+    "grade": 2,
+    "years_experience": 9,
+    "pbl_confidence": "confident",
+    "students_mentioned": [
+      "Taha",
+      "Yusuf"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "on_time",
+      "preferred_intervention": "resource",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T05",
+    "name": "Asma Rana",
+    "email": "asma.rana@example.edu.pk",
+    "campus": "Deodar",
+    "subject": "English",
+    "grade": 9,
+    "years_experience": 18,
+    "pbl_confidence": "confident",
+    "students_mentioned": [
+      "Hassan",
+      "Zara"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "on_time",
+      "preferred_intervention": "peer_support",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T06",
+    "name": "Zainab Chaudhry",
+    "email": "zainab.chaudhry@example.edu.pk",
+    "campus": "Deodar",
+    "subject": "Geography",
+    "grade": 5,
+    "years_experience": 13,
+    "pbl_confidence": "confident",
+    "students_mentioned": [
+      "Aliza",
+      "Eman"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "on_time",
+      "preferred_intervention": "peer_support",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T07",
+    "name": "Tariq Khan",
+    "email": "tariq.khan@example.edu.pk",
+    "campus": "Deodar",
+    "subject": "English",
+    "grade": 9,
+    "years_experience": 3,
+    "pbl_confidence": "confident",
+    "students_mentioned": [
+      "Alishba",
+      "Yusuf"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "on_time",
+      "preferred_intervention": "resource",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T08",
+    "name": "Farah Mirza",
+    "email": "farah.mirza@example.edu.pk",
+    "campus": "Deodar",
+    "subject": "General Science",
+    "grade": 9,
+    "years_experience": 8,
+    "pbl_confidence": "confident",
+    "students_mentioned": [
+      "Ibrahim",
+      "Haris"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "on_time",
+      "preferred_intervention": "resource",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T09",
+    "name": "Zeeshan Sheikh",
+    "email": "zeeshan.sheikh@example.edu.pk",
+    "campus": "Chinar",
+    "subject": "Urdu",
+    "grade": 1,
+    "years_experience": 5,
+    "pbl_confidence": "confident",
+    "students_mentioned": [
+      "Zara",
+      "Hania"
+    ],
+    "include_phone": true,
+    "hidden": {
+      "reliability": "sometimes_late",
+      "preferred_intervention": "resource",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T10",
+    "name": "Hina Iqbal",
+    "email": "hina.iqbal@example.edu.pk",
+    "campus": "Chinar",
+    "subject": "Mathematics",
+    "grade": 7,
+    "years_experience": 14,
+    "pbl_confidence": "confident",
+    "students_mentioned": [
+      "Minahil",
+      "Alishba"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "sometimes_late",
+      "preferred_intervention": "resource",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T11",
+    "name": "Mehwish Qureshi",
+    "email": "mehwish.qureshi@example.edu.pk",
+    "campus": "Chinar",
+    "subject": "Geography",
+    "grade": 2,
+    "years_experience": 4,
+    "pbl_confidence": "confident",
+    "students_mentioned": [
+      "Mahnoor",
+      "Ahmed"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "chronically_late",
+      "preferred_intervention": "targeted_feedback",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T12",
+    "name": "Omer Aslam",
+    "email": "omer.aslam@example.edu.pk",
+    "campus": "Chinar",
+    "subject": "General Science",
+    "grade": 3,
+    "years_experience": 9,
+    "pbl_confidence": "confident",
+    "students_mentioned": [
+      "Eman",
+      "Musa"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "chronically_late",
+      "preferred_intervention": "targeted_feedback",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T13",
+    "name": "Mehwish Iqbal",
+    "email": "mehwish.iqbal@example.edu.pk",
+    "campus": "Chinar",
+    "subject": "Science",
+    "grade": 10,
+    "years_experience": 5,
+    "pbl_confidence": "confident",
+    "students_mentioned": [
+      "Minahil",
+      "Taha"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "chronically_late",
+      "preferred_intervention": "worked_example",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T14",
+    "name": "Bilal Hussain",
+    "email": "bilal.hussain@example.edu.pk",
+    "campus": "Chinar",
+    "subject": "Mathematics",
+    "grade": 2,
+    "years_experience": 9,
+    "pbl_confidence": "confident",
+    "students_mentioned": [
+      "Haris",
+      "Ibrahim"
+    ],
+    "include_phone": true,
+    "hidden": {
+      "reliability": "chronically_late",
+      "preferred_intervention": "worked_example",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T15",
+    "name": "Imran Butt",
+    "email": "imran.butt@example.edu.pk",
+    "campus": "Chinar",
+    "subject": "Mathematics",
+    "grade": 3,
+    "years_experience": 11,
+    "pbl_confidence": "confident",
+    "students_mentioned": [
+      "Aliza",
+      "Alishba"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "chronically_late",
+      "preferred_intervention": "resource",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T16",
+    "name": "Zainab Hussain",
+    "email": "zainab.hussain@example.edu.pk",
+    "campus": "Kachnar",
+    "subject": "Social Studies",
+    "grade": 1,
+    "years_experience": 1,
+    "pbl_confidence": "new",
+    "students_mentioned": [
+      "Yusuf",
+      "Rayan"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "on_time",
+      "preferred_intervention": "worked_example",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T17",
+    "name": "Shazia Chaudhry",
+    "email": "shazia.chaudhry@example.edu.pk",
+    "campus": "Kachnar",
+    "subject": "Science",
+    "grade": 5,
+    "years_experience": 3,
+    "pbl_confidence": "new",
+    "students_mentioned": [
+      "Zara",
+      "Anaya"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "sometimes_late",
+      "preferred_intervention": "peer_support",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T18",
+    "name": "Uzma Qureshi",
+    "email": "uzma.qureshi@example.edu.pk",
+    "campus": "Kachnar",
+    "subject": "Computer Science",
+    "grade": 7,
+    "years_experience": 2,
+    "pbl_confidence": "new",
+    "students_mentioned": [
+      "Ibrahim",
+      "Inaya"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "on_time",
+      "preferred_intervention": "peer_support",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T19",
+    "name": "Saima Rana",
+    "email": "saima.rana@example.edu.pk",
+    "campus": "Kachnar",
+    "subject": "Mathematics",
+    "grade": 5,
+    "years_experience": 3,
+    "pbl_confidence": "new",
+    "students_mentioned": [
+      "Haris",
+      "Saad"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "sometimes_late",
+      "preferred_intervention": "peer_support",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T20",
+    "name": "Hamza Khan",
+    "email": "hamza.khan@example.edu.pk",
+    "campus": "Kachnar",
+    "subject": "Art",
+    "grade": 10,
+    "years_experience": 2,
+    "pbl_confidence": "new",
+    "students_mentioned": [
+      "Ibrahim",
+      "Zara"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "on_time",
+      "preferred_intervention": "resource",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T21",
+    "name": "Ayesha Nawaz",
+    "email": "ayesha.nawaz@example.edu.pk",
+    "campus": "Kachnar",
+    "subject": "Art",
+    "grade": 6,
+    "years_experience": 4,
+    "pbl_confidence": "new",
+    "students_mentioned": [
+      "Eman",
+      "Mahnoor"
+    ],
+    "include_phone": true,
+    "hidden": {
+      "reliability": "chronically_late",
+      "preferred_intervention": "worked_example",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T22",
+    "name": "Omer Rana",
+    "email": "omer.rana@example.edu.pk",
+    "campus": "Kachnar",
+    "subject": "General Science",
+    "grade": 4,
+    "years_experience": 4,
+    "pbl_confidence": "new",
+    "students_mentioned": [
+      "Inaya",
+      "Hassan"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "sometimes_late",
+      "preferred_intervention": "worked_example",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T23",
+    "name": "Hamza Butt",
+    "email": "hamza.butt@example.edu.pk",
+    "campus": "Shisham",
+    "subject": "Urdu",
+    "grade": 7,
+    "years_experience": 18,
+    "pbl_confidence": "some",
+    "students_mentioned": [
+      "Saad",
+      "Hania"
+    ],
+    "include_phone": true,
+    "hidden": {
+      "reliability": "sometimes_late",
+      "preferred_intervention": "worked_example",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T24",
+    "name": "Ayesha Qureshi",
+    "email": "ayesha.qureshi@example.edu.pk",
+    "campus": "Shisham",
+    "subject": "Geography",
+    "grade": 10,
+    "years_experience": 13,
+    "pbl_confidence": "some",
+    "students_mentioned": [
+      "Daniyal",
+      "Haris"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "sometimes_late",
+      "preferred_intervention": "worked_example",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T25",
+    "name": "Adeel Chaudhry",
+    "email": "adeel.chaudhry@example.edu.pk",
+    "campus": "Shisham",
+    "subject": "Urdu",
+    "grade": 5,
+    "years_experience": 13,
+    "pbl_confidence": "some",
+    "students_mentioned": [
+      "Yusuf",
+      "Mahnoor"
+    ],
+    "include_phone": true,
+    "hidden": {
+      "reliability": "sometimes_late",
+      "preferred_intervention": "peer_support",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T26",
+    "name": "Zainab Raza",
+    "email": "zainab.raza@example.edu.pk",
+    "campus": "Shisham",
+    "subject": "Science",
+    "grade": 10,
+    "years_experience": 15,
+    "pbl_confidence": "some",
+    "students_mentioned": [
+      "Areeba",
+      "Ahmed"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "on_time",
+      "preferred_intervention": "worked_example",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T27",
+    "name": "Usman Rana",
+    "email": "usman.rana@example.edu.pk",
+    "campus": "Shisham",
+    "subject": "Art",
+    "grade": 3,
+    "years_experience": 17,
+    "pbl_confidence": "some",
+    "students_mentioned": [
+      "Rayan",
+      "Mahnoor"
+    ],
+    "include_phone": true,
+    "hidden": {
+      "reliability": "sometimes_late",
+      "preferred_intervention": "peer_support",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T28",
+    "name": "Asad Khan",
+    "email": "asad.khan@example.edu.pk",
+    "campus": "Shisham",
+    "subject": "Art",
+    "grade": 5,
+    "years_experience": 5,
+    "pbl_confidence": "some",
+    "students_mentioned": [
+      "Areeba",
+      "Ahmed"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "on_time",
+      "preferred_intervention": "peer_support",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T29",
+    "name": "Mehwish Mirza",
+    "email": "mehwish.mirza@example.edu.pk",
+    "campus": "Peepal",
+    "subject": "General Science",
+    "grade": 5,
+    "years_experience": 14,
+    "pbl_confidence": "confident",
+    "students_mentioned": [
+      "Inaya",
+      "Aliza"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "on_time",
+      "preferred_intervention": "targeted_feedback",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T30",
+    "name": "Iqra Akhtar",
+    "email": "iqra.akhtar@example.edu.pk",
+    "campus": "Peepal",
+    "subject": "Mathematics",
+    "grade": 10,
+    "years_experience": 4,
+    "pbl_confidence": "confident",
+    "students_mentioned": [
+      "Anaya",
+      "Mahnoor"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "on_time",
+      "preferred_intervention": "targeted_feedback",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T31",
+    "name": "Kamran Butt",
+    "email": "kamran.butt@example.edu.pk",
+    "campus": "Peepal",
+    "subject": "Geography",
+    "grade": 8,
+    "years_experience": 17,
+    "pbl_confidence": "confident",
+    "students_mentioned": [
+      "Minahil",
+      "Taha"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "on_time",
+      "preferred_intervention": "resource",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T32",
+    "name": "Uzma Butt",
+    "email": "uzma.butt@example.edu.pk",
+    "campus": "Peepal",
+    "subject": "Social Studies",
+    "grade": 10,
+    "years_experience": 11,
+    "pbl_confidence": "confident",
+    "students_mentioned": [
+      "Mahnoor",
+      "Ahmed"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "on_time",
+      "preferred_intervention": "peer_support",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T33",
+    "name": "Sadia Butt",
+    "email": "sadia.butt@example.edu.pk",
+    "campus": "Peepal",
+    "subject": "Computer Science",
+    "grade": 8,
+    "years_experience": 14,
+    "pbl_confidence": "confident",
+    "students_mentioned": [
+      "Minahil",
+      "Mahnoor"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "on_time",
+      "preferred_intervention": "peer_support",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T34",
+    "name": "Tariq Hussain",
+    "email": "tariq.hussain@example.edu.pk",
+    "campus": "Peepal",
+    "subject": "Mathematics",
+    "grade": 4,
+    "years_experience": 12,
+    "pbl_confidence": "confident",
+    "students_mentioned": [
+      "Hania",
+      "Anaya"
+    ],
+    "include_phone": true,
+    "hidden": {
+      "reliability": "on_time",
+      "preferred_intervention": "worked_example",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T35",
+    "name": "Ayesha Siddiqui",
+    "email": "ayesha.siddiqui@example.edu.pk",
+    "campus": "Kikar",
+    "subject": "English",
+    "grade": 1,
+    "years_experience": 11,
+    "pbl_confidence": "some",
+    "students_mentioned": [
+      "Areeba",
+      "Aliza"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "on_time",
+      "preferred_intervention": "targeted_feedback",
+      "responsive_to_feedback": false
+    }
+  },
+  {
+    "id": "T36",
+    "name": "Asad Aslam",
+    "email": "asad.aslam@example.edu.pk",
+    "campus": "Kikar",
+    "subject": "Geography",
+    "grade": 7,
+    "years_experience": 17,
+    "pbl_confidence": "some",
+    "students_mentioned": [
+      "Daniyal",
+      "Eman"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "on_time",
+      "preferred_intervention": "targeted_feedback",
+      "responsive_to_feedback": false
+    }
+  },
+  {
+    "id": "T37",
+    "name": "Zeeshan Akhtar",
+    "email": "zeeshan.akhtar@example.edu.pk",
+    "campus": "Kikar",
+    "subject": "Science",
+    "grade": 7,
+    "years_experience": 17,
+    "pbl_confidence": "some",
+    "students_mentioned": [
+      "Alishba",
+      "Areeba"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "on_time",
+      "preferred_intervention": "targeted_feedback",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T38",
+    "name": "Bushra Akhtar",
+    "email": "bushra.akhtar@example.edu.pk",
+    "campus": "Kikar",
+    "subject": "English",
+    "grade": 5,
+    "years_experience": 7,
+    "pbl_confidence": "some",
+    "students_mentioned": [
+      "Hassan",
+      "Zara"
+    ],
+    "include_phone": true,
+    "hidden": {
+      "reliability": "sometimes_late",
+      "preferred_intervention": "peer_support",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T39",
+    "name": "Usman Akhtar",
+    "email": "usman.akhtar@example.edu.pk",
+    "campus": "Kikar",
+    "subject": "Social Studies",
+    "grade": 1,
+    "years_experience": 5,
+    "pbl_confidence": "some",
+    "students_mentioned": [
+      "Hania",
+      "Taha"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "on_time",
+      "preferred_intervention": "peer_support",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T40",
+    "name": "Sana Hussain",
+    "email": "sana.hussain@example.edu.pk",
+    "campus": "Kikar",
+    "subject": "Computer Science",
+    "grade": 6,
+    "years_experience": 6,
+    "pbl_confidence": "some",
+    "students_mentioned": [
+      "Inaya",
+      "Yusuf"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "on_time",
+      "preferred_intervention": "worked_example",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T41",
+    "name": "Asma Akhtar",
+    "email": "asma.akhtar@example.edu.pk",
+    "campus": "Neem",
+    "subject": "Science",
+    "grade": 9,
+    "years_experience": 17,
+    "pbl_confidence": "some",
+    "students_mentioned": [
+      "Minahil",
+      "Zara"
+    ],
+    "include_phone": true,
+    "hidden": {
+      "reliability": "sometimes_late",
+      "preferred_intervention": "worked_example",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T42",
+    "name": "Kamran Aslam",
+    "email": "kamran.aslam@example.edu.pk",
+    "campus": "Neem",
+    "subject": "Urdu",
+    "grade": 3,
+    "years_experience": 12,
+    "pbl_confidence": "some",
+    "students_mentioned": [
+      "Mahnoor",
+      "Ahmed"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "sometimes_late",
+      "preferred_intervention": "worked_example",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T43",
+    "name": "Nadia Raza",
+    "email": "nadia.raza@example.edu.pk",
+    "campus": "Neem",
+    "subject": "General Science",
+    "grade": 4,
+    "years_experience": 17,
+    "pbl_confidence": "some",
+    "students_mentioned": [
+      "Mahnoor",
+      "Rayan"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "chronically_late",
+      "preferred_intervention": "worked_example",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T44",
+    "name": "Naveed Siddiqui",
+    "email": "naveed.siddiqui@example.edu.pk",
+    "campus": "Neem",
+    "subject": "General Science",
+    "grade": 3,
+    "years_experience": 17,
+    "pbl_confidence": "some",
+    "students_mentioned": [
+      "Mahnoor",
+      "Areeba"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "sometimes_late",
+      "preferred_intervention": "worked_example",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T45",
+    "name": "Faisal Javed",
+    "email": "faisal.javed@example.edu.pk",
+    "campus": "Neem",
+    "subject": "Art",
+    "grade": 7,
+    "years_experience": 7,
+    "pbl_confidence": "some",
+    "students_mentioned": [
+      "Areeba",
+      "Zara"
+    ],
+    "include_phone": true,
+    "hidden": {
+      "reliability": "chronically_late",
+      "preferred_intervention": "worked_example",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T46",
+    "name": "Hamza Qureshi",
+    "email": "hamza.qureshi@example.edu.pk",
+    "campus": "Neem",
+    "subject": "Computer Science",
+    "grade": 10,
+    "years_experience": 15,
+    "pbl_confidence": "some",
+    "students_mentioned": [
+      "Hassan",
+      "Yusuf"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "sometimes_late",
+      "preferred_intervention": "worked_example",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T47",
+    "name": "Faisal Iqbal",
+    "email": "faisal.iqbal@example.edu.pk",
+    "campus": "Jaman",
+    "subject": "Mathematics",
+    "grade": 8,
+    "years_experience": 8,
+    "pbl_confidence": "confident",
+    "students_mentioned": [
+      "Eman",
+      "Ahmed"
+    ],
+    "include_phone": true,
+    "hidden": {
+      "reliability": "sometimes_late",
+      "preferred_intervention": "peer_support",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T48",
+    "name": "Mehwish Akhtar",
+    "email": "mehwish.akhtar@example.edu.pk",
+    "campus": "Jaman",
+    "subject": "English",
+    "grade": 4,
+    "years_experience": 17,
+    "pbl_confidence": "confident",
+    "students_mentioned": [
+      "Ibrahim",
+      "Daniyal"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "on_time",
+      "preferred_intervention": "peer_support",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T49",
+    "name": "Ayesha Javed",
+    "email": "ayesha.javed@example.edu.pk",
+    "campus": "Jaman",
+    "subject": "General Science",
+    "grade": 2,
+    "years_experience": 2,
+    "pbl_confidence": "new",
+    "students_mentioned": [
+      "Saad",
+      "Taha"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "chronically_late",
+      "preferred_intervention": "worked_example",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T50",
+    "name": "Ali Akhtar",
+    "email": "ali.akhtar@example.edu.pk",
+    "campus": "Jaman",
+    "subject": "Urdu",
+    "grade": 10,
+    "years_experience": 3,
+    "pbl_confidence": "new",
+    "students_mentioned": [
+      "Hania",
+      "Musa"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "on_time",
+      "preferred_intervention": "peer_support",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T51",
+    "name": "Amna Qureshi",
+    "email": "amna.qureshi@example.edu.pk",
+    "campus": "Jaman",
+    "subject": "Geography",
+    "grade": 6,
+    "years_experience": 11,
+    "pbl_confidence": "some",
+    "students_mentioned": [
+      "Inaya",
+      "Ibrahim"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "chronically_late",
+      "preferred_intervention": "targeted_feedback",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T52",
+    "name": "Rubina Akhtar",
+    "email": "rubina.akhtar@example.edu.pk",
+    "campus": "Jaman",
+    "subject": "Geography",
+    "grade": 6,
+    "years_experience": 5,
+    "pbl_confidence": "some",
+    "students_mentioned": [
+      "Saad",
+      "Ahmed"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "sometimes_late",
+      "preferred_intervention": "resource",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T53",
+    "name": "Farah Javed",
+    "email": "farah.javed@example.edu.pk",
+    "campus": "Amaltas",
+    "subject": "Urdu",
+    "grade": 2,
+    "years_experience": 17,
+    "pbl_confidence": "some",
+    "students_mentioned": [
+      "Eman",
+      "Minahil"
+    ],
+    "include_phone": true,
+    "hidden": {
+      "reliability": "chronically_late",
+      "preferred_intervention": "resource",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T54",
+    "name": "Hina Malik",
+    "email": "hina.malik@example.edu.pk",
+    "campus": "Amaltas",
+    "subject": "English",
+    "grade": 7,
+    "years_experience": 6,
+    "pbl_confidence": "some",
+    "students_mentioned": [
+      "Areeba",
+      "Minahil"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "chronically_late",
+      "preferred_intervention": "peer_support",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T55",
+    "name": "Fariha Malik",
+    "email": "fariha.malik@example.edu.pk",
+    "campus": "Amaltas",
+    "subject": "Urdu",
+    "grade": 2,
+    "years_experience": 17,
+    "pbl_confidence": "some",
+    "students_mentioned": [
+      "Hassan",
+      "Musa"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "chronically_late",
+      "preferred_intervention": "worked_example",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T56",
+    "name": "Sana Malik",
+    "email": "sana.malik@example.edu.pk",
+    "campus": "Amaltas",
+    "subject": "Science",
+    "grade": 5,
+    "years_experience": 7,
+    "pbl_confidence": "some",
+    "students_mentioned": [
+      "Rayan",
+      "Mahnoor"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "chronically_late",
+      "preferred_intervention": "worked_example",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T57",
+    "name": "Maryam Qureshi",
+    "email": "maryam.qureshi@example.edu.pk",
+    "campus": "Amaltas",
+    "subject": "Mathematics",
+    "grade": 8,
+    "years_experience": 17,
+    "pbl_confidence": "some",
+    "students_mentioned": [
+      "Anaya",
+      "Haris"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "chronically_late",
+      "preferred_intervention": "targeted_feedback",
+      "responsive_to_feedback": true
+    }
+  },
+  {
+    "id": "T58",
+    "name": "Adeel Nawaz",
+    "email": "adeel.nawaz@example.edu.pk",
+    "campus": "Amaltas",
+    "subject": "Mathematics",
+    "grade": 8,
+    "years_experience": 17,
+    "pbl_confidence": "some",
+    "students_mentioned": [
+      "Hassan",
+      "Alishba"
+    ],
+    "include_phone": false,
+    "hidden": {
+      "reliability": "chronically_late",
+      "preferred_intervention": "targeted_feedback",
+      "responsive_to_feedback": true
+    }
+  }
+]
