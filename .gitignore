@@ -15,3 +15,6 @@ __pycache__/
 
 # --- Licensed third-party templates (do not redistribute) ---
 *PBLWorks*
+
+# --- Demo run-time state (recreated by running Goldie) ---
+data/runtime/

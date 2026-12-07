@@ -25,15 +25,22 @@ if hs.exists():
     import csv
     for row in csv.DictReader(hs.open(encoding="utf-8")):
         if row["plan_id"].strip().upper() == tid:
-            truth[row["criterion"].strip()] = int(row["score"])
+            # A score can be a range like "3-4" when either level is acceptable to you.
+            lo, _, hi = row["score"].strip().partition("-")
+            truth[row["criterion"].strip()] = (int(lo), int(hi or lo))
             human.add(row["criterion"].strip())
 plan = (DATA / "plans" / f"{tid}_v1.md").read_text(encoding="utf-8")
 masked, _ = mask(plan, teacher["name"], teacher["students_mentioned"])
 
 
+def rng(c):
+    """Truth as a (low, high) range; a single score is a range of one."""
+    return truth[c] if isinstance(truth[c], tuple) else (truth[c], truth[c])
+
+
 def agreement(scores):
-    exact = sum(scores[c] == truth[c] for c in CRITERIA)
-    close = sum(abs(scores[c] - truth[c]) <= 1 for c in CRITERIA)
+    exact = sum(rng(c)[0] <= scores[c] <= rng(c)[1] for c in CRITERIA)
+    close = sum(rng(c)[0] - 1 <= scores[c] <= rng(c)[1] + 1 for c in CRITERIA)
     return exact, close
 
 
@@ -62,9 +69,11 @@ first = result["log"][0]["scores"]
 print(f"\n{'Criterion':<34}{'First':>6}{'Final':>6}{'Truth':>6}")
 for c in CRITERIA:
     who = "  (your score)" if c in human else ""
-    print(f"{CRITERIA[c]['name']:<34}{first[c]:>6}{final[c]:>6}{truth[c]:>6}{who}")
+    lo, hi = rng(c)
+    shown = f"{lo}" if lo == hi else f"{lo}-{hi}"
+    print(f"{CRITERIA[c]['name']:<34}{first[c]:>6}{final[c]:>6}{shown:>6}{who}")
 fe, fc = agreement(first)
 le, lc = agreement(final)
 print(f"\nReviewer alone : total {sum(first.values())}/36 | exact {fe}/9 | ±1 {fc}/9")
 print(f"With Critic    : total {sum(final.values())}/36 | exact {le}/9 | ±1 {lc}/9")
-print(f"Truth          : total {sum(truth.values())}/36")
+print(f"Truth          : total {sum(rng(c)[1] for c in CRITERIA)}/36 (upper end of any ranges)")
