@@ -1,0 +1,226 @@
+{
+  "T01": {
+    "first": {
+      "driving_question": 4,
+      "learning_goals": 4,
+      "sustained_inquiry": 4,
+      "authenticity": 4,
+      "voice_choice": 4,
+      "reflection": 4,
+      "critique_revision": 4,
+      "public_product": 4,
+      "scaffolds_assessment": 4
+    },
+    "final": {
+      "driving_question": 4,
+      "learning_goals": 2,
+      "sustained_inquiry": 4,
+      "authenticity": 4,
+      "voice_choice": 4,
+      "reflection": 3,
+      "critique_revision": 4,
+      "public_product": 4,
+      "scaffolds_assessment": 4
+    },
+    "fake_quotes": 0,
+    "rounds": 3,
+    "escalated": true,
+    "seconds": 55.1
+  },
+  "T18": {
+    "first": {
+      "driving_question": 3,
+      "learning_goals": 2,
+      "sustained_inquiry": 3,
+      "authenticity": 3,
+      "voice_choice": 1,
+      "reflection": 2,
+      "critique_revision": 1,
+      "public_product": 2,
+      "scaffolds_assessment": 2
+    },
+    "final": {
+      "driving_question": 3,
+      "learning_goals": 2,
+      "sustained_inquiry": 2,
+      "authenticity": 3,
+      "voice_choice": 1,
+      "reflection": 2,
+      "critique_revision": 1,
+      "public_product": 2,
+      "scaffolds_assessment": 2
+    },
+    "fake_quotes": 0,
+    "rounds": 3,
+    "escalated": true,
+    "seconds": 37.1
+  },
+  "T25": {
+    "first": {
+      "driving_question": 4,
+      "learning_goals": 3,
+      "sustained_inquiry": 4,
+      "authenticity": 4,
+      "voice_choice": 4,
+      "reflection": 3,
+      "critique_revision": 2,
+      "public_product": 4,
+      "scaffolds_assessment": 4
+    },
+    "final": {
+      "driving_question": 4,
+      "learning_goals": 2,
+      "sustained_inquiry": 4,
+      "authenticity": 3,
+      "voice_choice": 3,
+      "reflection": 3,
+      "critique_revision": 2,
+      "public_product": 3,
+      "scaffolds_assessment": 4
+    },
+    "fake_quotes": 0,
+    "rounds": 2,
+    "escalated": false,
+    "seconds": 32.4
+  },
+  "T31": {
+    "first": {
+      "driving_question": 4,
+      "learning_goals": 4,
+      "sustained_inquiry": 4,
+      "authenticity": 4,
+      "voice_choice": 4,
+      "reflection": 4,
+      "critique_revision": 4,
+      "public_product": 3,
+      "scaffolds_assessment": 4
+    },
+    "final": {
+      "driving_question": 4,
+      "learning_goals": 2,
+      "sustained_inquiry": 3,
+      "authenticity": 3,
+      "voice_choice": 4,
+      "reflection": 4,
+      "critique_revision": 3,
+      "public_product": 3,
+      "scaffolds_assessment": 4
+    },
+    "fake_quotes": 0,
+    "rounds": 3,
+    "escalated": true,
+    "seconds": 47.8
+  },
+  "T36": {
+    "first": {
+      "driving_question": 3,
+      "learning_goals": 3,
+      "sustained_inquiry": 3,
+      "authenticity": 3,
+      "voice_choice": 2,
+      "reflection": 3,
+      "critique_revision": 2,
+      "public_product": 4,
+      "scaffolds_assessment": 3
+    },
+    "final": {
+      "driving_question": 3,
+      "learning_goals": 3,
+      "sustained_inquiry": 3,
+      "authenticity": 3,
+      "voice_choice": 2,
+      "reflection": 3,
+      "critique_revision": 2,
+      "public_product": 4,
+      "scaffolds_assessment": 2
+    },
+    "fake_quotes": 0,
+    "rounds": 2,
+    "escalated": false,
+    "seconds": 28.6
+  },
+  "T43": {
+    "first": {
+      "driving_question": 3,
+      "learning_goals": 2,
+      "sustained_inquiry": 3,
+      "authenticity": 3,
+      "voice_choice": 3,
+      "reflection": 3,
+      "critique_revision": 2,
+      "public_product": 2,
+      "scaffolds_assessment": 4
+    },
+    "final": {
+      "driving_question": 3,
+      "learning_goals": 2,
+      "sustained_inquiry": 2,
+      "authenticity": 3,
+      "voice_choice": 2,
+      "reflection": 3,
+      "critique_revision": 2,
+      "public_product": 2,
+      "scaffolds_assessment": 4
+    },
+    "fake_quotes": 0,
+    "rounds": 2,
+    "escalated": false,
+    "seconds": 25.2
+  },
+  "T49": {
+    "first": {
+      "driving_question": 1,
+      "learning_goals": 3,
+      "sustained_inquiry": 3,
+      "authenticity": 3,
+      "voice_choice": 4,
+      "reflection": 2,
+      "critique_revision": 2,
+      "public_product": 1,
+      "scaffolds_assessment": 4
+    },
+    "final": {
+      "driving_question": 1,
+      "learning_goals": 2,
+      "sustained_inquiry": 3,
+      "authenticity": 3,
+      "voice_choice": 3,
+      "reflection": 2,
+      "critique_revision": 2,
+      "public_product": 1,
+      "scaffolds_assessment": 3
+    },
+    "fake_quotes": 0,
+    "rounds": 3,
+    "escalated": false,
+    "seconds": 36.4
+  },
+  "T55": {
+    "first": {
+      "driving_question": 4,
+      "learning_goals": 4,
+      "sustained_inquiry": 4,
+      "authenticity": 4,
+      "voice_choice": 4,
+      "reflection": 4,
+      "critique_revision": 4,
+      "public_product": 4,
+      "scaffolds_assessment": 4
+    },
+    "final": {
+      "driving_question": 4,
+      "learning_goals": 4,
+      "sustained_inquiry": 4,
+      "authenticity": 2,
+      "voice_choice": 4,
+      "reflection": 3,
+      "critique_revision": 4,
+      "public_product": 3,
+      "scaffolds_assessment": 4
+    },
+    "fake_quotes": 0,
+    "rounds": 3,
+    "escalated": true,
+    "seconds": 57.0
+  }
+}
