@@ -4,6 +4,17 @@ import pandas as pd
 
 st.set_page_config(page_title="Goldie · PBL Coach", page_icon="🌟", layout="wide")
 
+import os
+
+APP_PASSWORD = os.getenv("APP_PASSWORD")
+if APP_PASSWORD and not st.session_state.get("authed"):
+    st.title("🌟 Goldie")
+    entered = st.text_input("Password", type="password")
+    if entered == APP_PASSWORD:
+        st.session_state.authed = True
+        st.rerun()
+    st.stop()
+
 from config.rubric import CRITERIA
 from goldie.coach import track_record
 from goldie import store
