@@ -64,6 +64,8 @@ def advance_week() -> list[str]:
     state, truth, report = store.load_state(), _truth(), []
 
     for tid, rec in state.items():
+        if tid not in teachers:          # real Classroom teachers are not simulated
+            continue
         if not rec["history"] or rec["history"][-1].get("outcome") != "pending" or rec.get("awaiting_review"):
             continue
         hidden = teachers[tid]["hidden"]

@@ -18,3 +18,7 @@ __pycache__/
 
 # --- Demo run-time state (recreated by running Goldie) ---
 data/runtime/
+
+
+# --- REAL teachers' data from Google Classroom: never on GitHub ---
+data/live/

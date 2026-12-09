@@ -25,13 +25,26 @@ from langgraph.graph import END, START, StateGraph
 from langgraph.types import Command, interrupt
 
 from config.rubric import CRITERIA
-from goldie import store
+from goldie import classroom, store
 from goldie.coach import decide, green_light_message, track_record
 from goldie.privacy import mask, unmask
 from goldie.review_loop import diagnose
 
 DATA = Path("data/synthetic")
 TEACHERS = {t["id"]: t for t in json.loads((DATA / "teachers.json").read_text(encoding="utf-8"))}
+
+
+def refresh_live_teachers() -> None:
+    """Add the real Google Classroom teachers (L01, L02...) to TEACHERS, in place."""
+    TEACHERS.update(classroom.live_teachers())
+
+
+refresh_live_teachers()
+
+
+def plan_path(tid: str, version: int) -> Path:
+    folder = classroom.PLANS if classroom.is_live(tid) else DATA / "plans"
+    return folder / f"{tid}_v{version}.md"
 VISIBLE = ("id", "campus", "subject", "grade", "years_experience", "pbl_confidence")  # never 'hidden'
 
 
@@ -79,7 +92,7 @@ def intake_node(s: CycleState) -> dict:
     tid = s["teacher_id"]
     t = TEACHERS[tid]
     version = store.teacher_record(store.load_state(), tid)["version"]
-    plan = (DATA / "plans" / f"{tid}_v{version}.md").read_text(encoding="utf-8")
+    plan = plan_path(tid, version).read_text(encoding="utf-8")
     masked, mapping = mask(plan, t["name"], t["students_mentioned"])
     return {"version": version, "masked_plan": masked, "mapping": mapping,
             "log": s["log"] + [{"step": "intake", "version": version, "masked_items": len(mapping)}]}
@@ -175,8 +188,14 @@ def act_node(s: CycleState) -> dict:
     if action in ("approve", "edit"):
         text = s["approval"].get("message") or decision["message"]
         final = unmask(text, s["mapping"])            # real names only now, on our side
+        delivery = "Simulated teacher: saved to outbox."
+        if classroom.is_live(tid):
+            try:
+                delivery = classroom.deliver(tid, final)
+            except Exception as e:                       # never lose an approved message
+                delivery = f"Classroom delivery FAILED ({e}); message kept in outbox."
         store.add_to_outbox({"teacher_id": tid, "teacher": TEACHERS[tid]["name"], "cycle": rec["cycle"],
-                             "intervention": decision["intervention"], "message": final})
+                             "intervention": decision["intervention"], "message": final, "delivery": delivery})
         if decision["intervention"] == "green_light":
             rec["status"] = "launch_ready"
         else:

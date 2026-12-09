@@ -6,3 +6,5 @@ python-dotenv
 pydantic
 pytest
 langgraph-checkpoint-sqlite
+streamlit
+pypdf
