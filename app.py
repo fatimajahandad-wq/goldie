@@ -18,7 +18,7 @@ if APP_PASSWORD and not st.session_state.get("authed"):
 from config.rubric import CRITERIA
 from goldie.coach import track_record
 from goldie import store
-from goldie.coaching_graph import TEACHERS, build_graph, pending_approval, resume_cycle, start_cycle
+from goldie.coaching_graph import TEACHERS, build_graph, pending_approval, resume_cycle, start_cycle, plan_path
 
 
 @st.cache_resource
@@ -83,30 +83,46 @@ if page == "Approval Queue":
                 start_cycle(graph, tid)
         st.rerun()
 
-    # --- Part 2: one card per decision waiting for approval ---
+        # --- Part 2: one card per decision waiting for approval ---
     for tid, p in pending.items():
         d = p["decision"]
+        version = store.teacher_record(state, tid)["version"]
         with st.container(border=True):
             st.subheader(label(tid))
-            st.metric("Diagnosis", f"{p['total']}/36")
-            if p["escalated"]:
-                st.warning("⚠ Escalated: the Reviewer and Critic could not agree after 3 rounds.")
-            st.markdown(f"**Memory:** {p['outcome_note']}")
-            st.markdown(f"**Track record (facts):** `{p['track_record']}`")
-            targets = ", ".join(CRITERIA[c]["name"] for c in d["target_criteria"]) or "-"
-            st.markdown(f"**Goldie's decision:** `{d['intervention']}` on **{targets}**")
-            st.markdown(f"**Why:** {p['rationale']}")
+            left, right = st.columns([1, 1], gap="large")
 
-            msg = st.text_area("Message to the teacher (you can edit it)", p["preview"],
-                               height=250, key=f"msg_{tid}")
-            col1, col2 = st.columns(2)
-            if col1.button("✅ Approve & send", key=f"ok_{tid}", type="primary"):
-                action = "edit" if msg != p["preview"] else "approve"
-                resume_cycle(graph, tid, action, msg)
-                st.rerun()
-            if col2.button("✖ Reject", key=f"no_{tid}"):
-                resume_cycle(graph, tid, "reject")
-                st.rerun()
+            # LEFT: the plan exactly as the teacher wrote it
+            with left:
+                st.markdown(f"**📄 Plan Goldie reviewed (v{version})**")
+                with st.container(height=650):
+                    path = plan_path(tid, version)
+                    if path.exists():
+                        st.markdown(path.read_text(encoding="utf-8"))
+                    else:
+                        st.caption("Plan file not found.")
+
+            # RIGHT: Goldie's diagnosis, decision and draft message
+            with right:
+                st.metric("Diagnosis", f"{p['total']}/36")
+                if p["escalated"]:
+                    st.warning("⚠ Escalated: the Reviewer and Critic could not agree after 3 rounds.")
+                st.markdown(f"**Memory:** {p['outcome_note']}")
+                st.markdown(f"**Track record (facts):** `{p['track_record']}`")
+                targets = ", ".join(CRITERIA[c]["name"] for c in d["target_criteria"]) or "-"
+                st.markdown(f"**Goldie's decision:** `{d['intervention']}` on **{targets}**")
+                st.markdown(f"**Why:** {p['rationale']}")
+
+                msg = st.text_area("Message to the teacher (you can edit it)", p["preview"],
+                                   height=300, key=f"msg_{tid}")
+                col1, col2 = st.columns(2)
+                if col1.button("✅ Approve & send", key=f"ok_{tid}", type="primary"):
+                    action = "edit" if msg != p["preview"] else "approve"
+                    resume_cycle(graph, tid, action, msg)
+                    st.rerun()
+                if col2.button("✖ Reject", key=f"no_{tid}"):
+                    resume_cycle(graph, tid, "reject")
+                    st.rerun()
+    
 
 
 # ---------------- Cohort Board (next step) ----------------
