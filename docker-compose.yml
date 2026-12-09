@@ -1,0 +1,15 @@
+# Run Goldie in a container:
+#   1. Put your keys in a .env file (see README)
+#   2. docker compose up --build
+#   3. Open http://localhost:8501
+services:
+  goldie:
+    build: .
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env                      # OPENAI_API_KEY, LANGSMITH_*, GOLDIE_MODEL... (never baked into the image)
+    volumes:
+      - ./data:/app/data          # Goldie's memory and plans survive container restarts
+      # Live Google Classroom mode (optional): also mount your Google login
+      # - ./token.json:/app/token.json

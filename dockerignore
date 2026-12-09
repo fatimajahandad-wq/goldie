@@ -1,0 +1,13 @@
+# Never copy secrets or local clutter into the image
+.env
+credentials.json
+token.json
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.git/
+data/runtime/
+data/live/
+data_backup*/
+eval/raw_scores.json
