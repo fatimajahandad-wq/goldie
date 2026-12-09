@@ -42,6 +42,17 @@ with st.sidebar:
 if page == "Approval Queue":
     st.title("Approval Queue")
     st.caption("Nothing reaches a teacher until you approve it.")
+        # --- Part 0: fetch new submissions from Google Classroom ---
+    if st.button("📥 Check Google Classroom"):
+        from goldie.classroom import sync
+        try:
+            with st.spinner("Checking Google Classroom for new submissions..."):
+                st.session_state.sync_report = sync()
+        except Exception as e:
+            st.session_state.sync_report = [f"Could not reach Google Classroom: {e}"]
+        st.rerun()
+    for line in st.session_state.get("sync_report", []):
+        st.write("•", line)
 
     # --- Part 1: ask Goldie to review new submissions ---
     waiting = [tid for tid in TEACHERS
