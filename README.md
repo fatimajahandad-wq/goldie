@@ -3,7 +3,7 @@
 
 ![tests](https://github.com/fatimajahandad-wq/goldie/actions/workflows/tests.yml/badge.svg)
 
-**Live demo:** [LIVE_URL] (password provided with the submission) · **Demo video:** [VIDEO_URL]
+**Live demo:** [goldie-pbl-coach.streamlit.app](https://goldie-pbl-coach.streamlit.app/) (password provided with the submission) · **Demo video:** [Watch the demo](https://drive.google.com/file/d/1WPJD6RaEwaiXjSbTdksw5M-mJpgQYCA6/view?usp=sharing)
 
 > Agentic AI Bootcamp capstone (Atomcamp) by **Fatima Jahandad**
 
