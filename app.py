@@ -54,16 +54,22 @@ if page == "Approval Queue":
     st.title("Approval Queue")
     st.caption("Nothing reaches a teacher until you approve it.")
         # --- Part 0: fetch new submissions from Google Classroom ---
-    if st.button("📥 Check Google Classroom"):
-        from goldie.classroom import sync
-        try:
-            with st.spinner("Checking Google Classroom for new submissions..."):
-                st.session_state.sync_report = sync()
-        except Exception as e:
-            st.session_state.sync_report = [f"Could not reach Google Classroom: {e}"]
-        st.rerun()
-    for line in st.session_state.get("sync_report", []):
-        st.write("•", line)
+        # --- Part 0: fetch new submissions from Google Classroom (only where live mode is set up) ---
+    from goldie.classroom import CONFIG_FILE
+    if CONFIG_FILE.exists():
+        if st.button("📥 Check Google Classroom"):
+            from goldie.classroom import sync
+            try:
+                with st.spinner("Checking Google Classroom for new submissions..."):
+                    st.session_state.sync_report = sync()
+            except Exception as e:
+                st.session_state.sync_report = [f"Could not reach Google Classroom: {e}"]
+            st.rerun()
+        for line in st.session_state.get("sync_report", []):
+            st.write("•", line)
+    else:
+        st.info("🔒 Live Google Classroom mode runs on the coordinator's own computer, so real teachers' "
+                "data never leaves the school. This online demo uses 58 simulated teachers.")
 
     # --- Part 1: ask Goldie to review new submissions ---
     waiting = [tid for tid in TEACHERS
